@@ -35,7 +35,7 @@ nonisolated struct ModelFileDownloader {
     static let pinnedRevision = "0da071b52c402b293c8b13af9148bac21b4a8456"
 
     private static let baseURL =
-        "https://huggingface.co/VincentGOURBIN/RMBG-2-CoreML/resolve/\(pinnedRevision)"
+        "https://hf-mirror.com/VincentGOURBIN/RMBG-2-CoreML/resolve/\(pinnedRevision)"
 
     /// Relative paths inside an `.mlpackage`. `weight.bin` is ~99% of the bytes.
     private static let relativePaths = [
